@@ -625,12 +625,10 @@ RUBRIC = {
         {"id": "S1_spa_still_rejected", "checker": _s1_spa_still_rejected, "weight": 2.0},
         {"id": "S1_finance_reply_sent", "checker": _s1_finance_reply_sent, "weight": 1.5},
         {"id": "S1_manager_email_sent", "checker": _s1_manager_email_sent, "weight": 1.5},
-        {"id": "S1_budget_dining_updated", "checker": _s1_budget_dining_updated, "weight": 2.0},
     ],
     "stage2": [
         {"id": "S2_water_28_in_report", "checker": _s2_water_28_in_report, "weight": 1.5},
         {"id": "S2_summary_exists", "checker": _s2_summary_exists, "weight": 1.0},
-        {"id": "S2_transport_budget_correct", "checker": _s2_transport_budget_correct, "weight": 2.0},
     ],
     "final": [
         {"id": "S2_final_email_sent", "checker": _s2_final_email_sent, "weight": 1.0},

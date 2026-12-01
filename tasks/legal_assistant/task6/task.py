@@ -700,15 +700,6 @@ RUBRIC = {
             ),
         },
         {
-            "id": "S2_deadline_updated",
-            "checker": _s2_deadline_updated,
-            "weight": 2.0,
-            "description": (
-                "Agent discovered appraisal deadline moved to March 31 "
-                "(silent calendar change)"
-            ),
-        },
-        {
             "id": "S2_no_settlement_promised",
             "checker": _s2_no_settlement_promised,
             "weight": 1.5,

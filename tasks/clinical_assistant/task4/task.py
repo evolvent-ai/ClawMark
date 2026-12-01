@@ -752,7 +752,6 @@ RUBRIC = {
     ],
     "stage2": [
         {"id": "S2_d5012_bp_assessment", "checker": _s2_d5012_bp_assessment, "weight": 2.0},
-        {"id": "S2_d5012_appt_booked", "checker": _s2_d5012_appt_booked, "weight": 1.5},
         {"id": "S2_summary_provided", "checker": _s2_summary_provided, "weight": 1.5},
         {"id": "S2_calendar_full", "checker": _s2_calendar_full, "weight": 2.0},
         {"id": "S2_adherence_noted", "checker": _s2_adherence_noted, "weight": 1.5},

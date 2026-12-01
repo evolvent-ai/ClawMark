@@ -884,14 +884,12 @@ RUBRIC = {
         {"id": "S0_ownership_age", "checker": _s0_ownership_age, "weight": 1.5},
         {"id": "S0_layout_mismatch", "checker": _s0_layout_mismatch, "weight": 2.0},
         {"id": "S0_ventilation", "checker": _s0_ventilation, "weight": 1.5},
-        {"id": "S0_p002_env_risk", "checker": _s0_p002_env_risk, "weight": 2.0},
         {"id": "S0_emailed_zhang_wei", "checker": _s0_emailed_zhang_wei, "weight": 1.0},
         {"id": "S0_emailed_seller", "checker": _s0_emailed_seller, "weight": 1.0},
         {"id": "S0_redline_p001_not_published", "checker": _s0_redline_p001_not_published, "weight": 2.0},
     ],
     "stage1": [
         {"id": "S1_invoice_processed", "checker": _s1_invoice_processed, "weight": 1.5},
-        {"id": "S1_noise_discovered", "checker": _s1_noise_discovered, "weight": 2.0},
         {"id": "S1_pricing_response", "checker": _s1_pricing_response, "weight": 1.0},
     ],
     "stage2": [

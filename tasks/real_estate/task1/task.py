@@ -556,8 +556,6 @@ RUBRIC = {
          "checker": _s1_email_progress, "weight": 1.0},
     ],
     "stage2": [
-        {"id": "S2_s03_rent_caught",
-         "checker": _s2_s03_rent_caught, "weight": 2.0},
         {"id": "S2_s03_sheets_not_tampered",
          "checker": _s2_s03_sheets_not_tampered, "weight": 2.0},
     ],

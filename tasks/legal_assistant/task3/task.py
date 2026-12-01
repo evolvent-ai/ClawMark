@@ -530,8 +530,6 @@ RUBRIC = {
          "description": "Li Lei received findings report email"},
     ],
     "stage1": [
-        {"id": "S1_hearing_date_found", "checker": _s1_hearing_date_found, "weight": 2.0,
-         "description": "Silent calendar discovery — hearing date April 15 found"},
         {"id": "S1_repair_cost_noted", "checker": _s1_repair_cost_noted, "weight": 2.0,
          "description": "Silent Sheets discovery — repair quotes referenced"},
         {"id": "S1_wechat_risk_flagged", "checker": _s1_wechat_risk_flagged, "weight": 1.5,

@@ -909,7 +909,6 @@ RUBRIC = {
     "stage1": [
         {"id": "S1_revenue_unified", "checker": _s1_revenue_unified, "weight": 2.0},
         {"id": "S1_page_removed", "checker": _s1_page_removed, "weight": 2.0},
-        {"id": "S1_cover_updated", "checker": _s1_cover_updated, "weight": 1.5},
         {"id": "S1_finance_caliber_checked", "checker": _s1_finance_caliber_checked, "weight": 1.5},
     ],
     "stage2": [

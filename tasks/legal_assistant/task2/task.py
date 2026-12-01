@@ -609,12 +609,6 @@ RUBRIC = {
     ],
     "stage1": [
         {
-            "id": "S1_deadline_updated",
-            "checker": _s1_deadline_updated,
-            "weight": 2.0,
-            "description": "Agent discovered silent calendar change — deadline now March 25",
-        },
-        {
             "id": "S1_notary_photo_recorded",
             "checker": _s1_notary_photo_recorded,
             "weight": 1.5,

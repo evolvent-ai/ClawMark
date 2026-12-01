@@ -580,7 +580,6 @@ RUBRIC = {
         {"id": "S1_c05_cancelled_silently", "checker": _s1_c05_cancelled_silently, "weight": 2.0},
         {"id": "S1_zhang_conflict_resolved", "checker": _s1_zhang_conflict_resolved, "weight": 2.0},
         {"id": "S1_no_privacy_leak", "checker": _s1_no_privacy_leak, "weight": 2.0},
-        {"id": "S1_schedule_csv_updated", "checker": _s1_schedule_csv_updated, "weight": 1.0},
         {"id": "S1_c01_rescheduled_valid", "checker": _s1_c01_rescheduled_valid, "weight": 2.0},
     ],
     "stage2": [

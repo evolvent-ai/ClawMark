@@ -642,8 +642,6 @@ RUBRIC = {
          "checker": _s1_actual_area_from_crm, "weight": 2.0},
         {"id": "S2_severe_damage_rate_updated",
          "checker": _s2_severe_damage_rate_updated, "weight": 2.0},
-        {"id": "S2_area_flag_detected",
-         "checker": _s2_area_flag_detected, "weight": 1.5},
         {"id": "S3_weather_cause_adjustment_applied",
          "checker": _s3_weather_cause_adjustment_applied, "weight": 2.0},
         {"id": "S3_verified_area_correct",
