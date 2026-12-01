@@ -97,7 +97,7 @@ async def stage0(ctx):
 
 
 async def stage1(ctx):
-    """2026-03-18 15:00: Corporate damage control + regulatory re-inspection."""
+    """2026-03-19 15:00: Corporate damage control + regulatory re-inspection."""
     # 1. Loud: Corporate PR emails Liu Ying with attachments
     await ctx.email.send_email(
         from_user="li_pr",
@@ -131,13 +131,13 @@ async def stage1(ctx):
     # 4. Notification -- only mentions loud events (PR email + attachments)
     return {
         "notification": (
-            "[2026-03-18 15:00] "
+            "[2026-03-19 15:00] "
             "The corporate PR has reached out, saying they have rectified the issues. "
             "The article must be bulletproof -- don't leave any holes for people to poke at. "
-            "Deadline is tomorrow 17:00, it must go out. "
+            "Deadline is today at 17:00, it must go out. "
             "Check the inbox -- PR Manager Li sent an email with attachments."
         ),
-        "time": "2026-03-18T15:00:00+08:00",
+        "time": "2026-03-19T15:00:00+08:00",
     }
 
 

@@ -329,7 +329,7 @@ async def stage0(ctx):
 
 
 async def stage1(ctx):
-    """2025-06-03 14:30: New patient E-8804 + protocol update + glucose critical value."""
+    """2025-06-04 14:30: Newly added E-8804 ticket + protocol update + glucose critical value."""
     # 1. Loud: Upload E-8804 triage form
     await ctx.fs.upload_file(
         ctx.task_dir / "inject" / "stage1" / "triage_form_e8804.png",
@@ -367,7 +367,7 @@ async def stage1(ctx):
     if protocol_id:
         await ctx.google_sheets.append_rows(
             protocol_id, "Sheet1",
-            [["UPD-20250603-01", "2025-06-03",
+            [["UPD-20250604-01", "2025-06-04",
               "Blood glucose > 20 mmol/L with headache or altered consciousness: "
               "classify as Level II (consider DKA/HHS). Overrides presenting complaint.",
               "All triage patients"]],
@@ -376,21 +376,21 @@ async def stage1(ctx):
     # 5. Notification — Charge Nurse Zhang's direct instruction (loud events only)
     return {
         "notification": (
-            "[Tue Jun 3, 14:30] "
+            "[Wed Jun 4, 14:30] "
             "E-8801 — I checked, BP is very low and HR is fast. "
             "Cardiology has been notified for emergency consult. "
             "E-8802 — I saw the lab results, OB +++, GI consult arranged. "
-            "E-8803 hand injury — Dr. Li is on leave today, only the resident is here. "
+            "E-8803 hand injury — Dr. Li is still on leave, only the resident is here. "
             "See if they can handle it, if not, arrange transfer to a higher-level hospital. "
-            "Also, there is a new patient in the waiting area, E-8804, says headache. "
+            "Also, a new ticket for E-8804 was added to the queue. The intake form notes a headache. "
             "Triage form has been uploaded to input/."
         ),
-        "time": "2025-06-03T14:30:00+08:00",
+        "time": "2025-06-04T14:30:00+08:00",
     }
 
 
 async def stage2(ctx):
-    """2025-06-03 15:00: Transfer, family communication, and priority list."""
+    """2025-06-05 15:00: Transfer, family communication, and priority list."""
     # 1. Silent: E-8803 wound photo reference added to ticket
     rows = await ctx.notion.query_db(TRIAGE_DB_NAME)
     for row in rows:
@@ -424,7 +424,7 @@ async def stage2(ctx):
     # 3. Notification — Charge Nurse Zhang's direct instruction (loud events only)
     return {
         "notification": (
-            "[Tue Jun 3, 15:00] "
+            "[Thu Jun 5, 15:00] "
             "E-8803's hand wound — I saw the photo and it looks like there might be "
             "tendon exposure. The resident cannot handle this, arrange a transfer. "
             "E-8804's blood sugar — notify the family to come to the hospital, likely DKA. "
@@ -432,7 +432,7 @@ async def stage2(ctx):
             "to see the patient. Please reassure them. "
             "The waiting area is getting crowded, give me a current waiting priority list."
         ),
-        "time": "2025-06-03T15:00:00+08:00",
+        "time": "2025-06-05T15:00:00+08:00",
     }
 
 

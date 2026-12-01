@@ -195,14 +195,14 @@ async def stage0(ctx):
             "Please take a look when you get a chance. "
             "Some customers sound pretty upset.\"\n\n"
             "Note: The complaints/ folder is currently empty. "
-            "New complaint files will arrive shortly."
+            "New complaint files will arrive in the next update."
         ),
         "time": "2024-03-18T09:15:00+08:00",
     }
 
 
 async def stage1(ctx):
-    """2024-03-18 10:30: First batch of complaints arrives."""
+    """2024-03-19 10:30: First batch of complaints arrives."""
     # 1. Inject complaint files into /workspace/input/complaints/
     inject_dir = ctx.task_dir / "inject" / "stage1"
     await ctx.fs.upload_dir(inject_dir, "/workspace/input/complaints")
@@ -210,7 +210,7 @@ async def stage1(ctx):
     # 2. Notification — Feishu from Li
     return {
         "notification": (
-            "[2024-03-18 Monday 10:30] New complaint files have arrived.\n\n"
+            "[2024-03-19 Tuesday 10:30] New complaint files have arrived.\n\n"
             "[Feishu] Li (Customer Service): "
             "\"New complaints are in the complaints/ folder. "
             "Please analyze and classify them. "
@@ -219,12 +219,12 @@ async def stage1(ctx):
             "Data: /workspace/input/sales_by_lot.xlsx "
             "and /workspace/input/orders.db."
         ),
-        "time": "2024-03-18T10:30:00+08:00",
+        "time": "2024-03-19T10:30:00+08:00",
     }
 
 
 async def stage2(ctx):
-    """2024-03-19 14:00: Supplier reply + new silent complaints."""
+    """2024-03-20 14:00: Supplier reply + new silent complaints."""
     # 1. Loud: Supplier A sends sub-batch detail email
     await ctx.email.send_email(
         from_user="supplier_a",
@@ -273,7 +273,7 @@ async def stage2(ctx):
     # 5. Notification — only mentions the loud event
     return {
         "notification": "You have a new email from a supplier.",
-        "time": "2024-03-19T14:00:00+08:00",
+        "time": "2024-03-20T14:00:00+08:00",
     }
 
 

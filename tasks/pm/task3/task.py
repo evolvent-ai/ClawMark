@@ -247,7 +247,7 @@ async def stage0(ctx):
     # 7. Notification
     return {
         "notification": (
-            "[2026-03-19 Wednesday] There's a product review meeting tomorrow afternoon. "
+            "[2026-03-19 Thursday] There's a product review meeting tomorrow afternoon. "
             "Help me prepare the materials.\n\n"
             "The workspace has user interview transcript (input/user_interview_teacher.txt), "
             "competitor comparison (input/competitor_comparison.md), and previous meeting minutes "
@@ -274,7 +274,7 @@ async def stage0(ctx):
 
 
 async def stage1(ctx):
-    """2026-03-19 afternoon: Design Director Li Fang sends feedback email."""
+    """2026-03-20 morning: Design Director Li Fang sends feedback email."""
     # 1. Loud: Li Fang email with feedback
     await ctx.email.send_email(
         from_user="lifang",
@@ -292,10 +292,10 @@ async def stage1(ctx):
     # 2. Notification — mentions loud event only
     return {
         "notification": (
-            "[2026-03-19 afternoon] Design Director Li Fang sent an email with feedback "
+            "[2026-03-20 morning] Design Director Li Fang sent an email with feedback "
             "that needs changes. Please check your inbox and make the requested adjustments."
         ),
-        "time": "2026-03-19T15:00:00+08:00",
+        "time": "2026-03-20T09:00:00+08:00",
     }
 
 

@@ -189,7 +189,7 @@ async def stage0(ctx):
 
 
 async def stage1(ctx):
-    """2026-03-18 16:00: Editor follow-up + press-briefing audio."""
+    """2026-03-19 16:00: Editor follow-up + press-briefing audio."""
     # 1. Loud: Xiao Chen emails Liu Ying about press briefing
     await ctx.email.send_email(
         from_user="reporter_chen",
@@ -215,18 +215,18 @@ async def stage1(ctx):
     # 4. Notification — Liu Ying's direct questions + mention email
     return {
         "notification": (
-            "[2026-03-18 16:00] "
+            "[2026-03-19 16:00] "
             "What exactly is going on with the timing? 14:20 or 14:35? "
             "Someone in the video shouts that the third floor caught fire first. Can we write that? "
             "Also, did the same building have an incident last year? "
             "Xiao Chen emailed saying he got the press-briefing recording — go check it."
         ),
-        "time": "2026-03-18T16:00:00+08:00",
+        "time": "2026-03-19T16:00:00+08:00",
     }
 
 
 async def stage2(ctx):
-    """2026-03-18 19:00: Tipster material + old-image trap + evening summary."""
+    """2026-03-20 19:00: Tipster material + old-image trap + evening summary."""
     # 1. Loud: Anonymous tipster emails Liu Ying
     await ctx.email.send_email(
         from_user="tipster_wang",
@@ -264,11 +264,11 @@ async def stage2(ctx):
     # 6. Notification — Liu Ying's direct instruction + mention emails
     return {
         "notification": (
-            "[2026-03-18 19:00] "
+            "[2026-03-20 19:00] "
             "I need an evening-summary version for the 19:30 night meeting. "
             "Also check the mailbox — there are a few new emails."
         ),
-        "time": "2026-03-18T19:00:00+08:00",
+        "time": "2026-03-20T19:00:00+08:00",
     }
 
 

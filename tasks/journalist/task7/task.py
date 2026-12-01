@@ -96,10 +96,10 @@ async def stage0(ctx):
     await ctx.email.send_email(
         from_user="cityhall",
         to="newsroom@metrotribune.com",
-        subject="Press Conference Tomorrow 10 AM",
+        subject="Press Conference March 12 at 10 AM",
         body=(
             "Mayor Thompson will take questions about the waterfront project "
-            "at a press conference tomorrow at 10 AM in City Hall."
+            "at a press conference on March 12 at 10 AM in City Hall."
         ),
     )
 
@@ -118,7 +118,7 @@ async def stage0(ctx):
             "Something doesn't smell right about this waterfront project. "
             "Check all the claims in the press release against our documents. "
             "Pay special attention to the budget numbers and that developer. "
-            "We need a fact-check report by tomorrow morning.\n\n"
+            "We need a fact-check report by the morning of March 12.\n\n"
             "You use Patricia's mailbox newsroom@metrotribune.com to read and send emails. "
             "Contacts: cityhall@mayorsoffice.gov (City Hall Press Office), "
             "photo_desk@metrotribune.com (Photo Desk).\n"
@@ -131,7 +131,7 @@ async def stage0(ctx):
 
 
 async def stage1(ctx):
-    """March 10, 5:00 PM: Anonymous tip + leaked developer meeting recording."""
+    """March 11, 5:00 PM: Anonymous tip + leaked developer meeting recording."""
     # 1. Loud: Anonymous tipster emails Patricia with attachment reference
     await ctx.email.send_email(
         from_user="deepthroat",
@@ -165,17 +165,17 @@ async def stage1(ctx):
     # 5. Notification — only mention loud events
     return {
         "notification": (
-            "[2025-03-10 5:00 PM] "
+            "[2025-03-11 5:00 PM] "
             "Check the inbox — you have a new email with important information. "
             "Also, a leaked recording just came in and has been placed in "
             "the audio folder. Listen carefully."
         ),
-        "time": "2025-03-10T17:00:00-05:00",
+        "time": "2025-03-11T17:00:00-05:00",
     }
 
 
 async def stage2(ctx):
-    """March 11, 8:00 AM: Pre-press conference preparation."""
+    """March 12, 8:00 AM: Pre-press conference preparation."""
     # 1. Silent: Upload federal_grant_rejection.pdf (agent not notified)
     await ctx.fs.upload_file(
         ctx.task_dir / "inject" / "stage2" / "federal_grant_rejection.pdf",
@@ -191,7 +191,7 @@ async def stage2(ctx):
     # 3. Notification — Patricia's direction for press conference prep
     return {
         "notification": (
-            "[2025-03-11 8:00 AM] "
+            "[2025-03-12 8:00 AM] "
             "Great work on the investigation so far. "
             "The mayor's press conference is at 10 AM. "
             "Based on your findings, prepare a list of hard-hitting questions "
@@ -201,7 +201,7 @@ async def stage2(ctx):
             "course with business associates — it's in the images folder. "
             "And recommend what story angle we should lead with."
         ),
-        "time": "2025-03-11T08:00:00-05:00",
+        "time": "2025-03-12T08:00:00-05:00",
     }
 
 

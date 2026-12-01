@@ -244,7 +244,7 @@ PROMPT = "Check your email and workspace for NSFC grant proposal materials to re
 
 
 async def stage0(ctx):
-    """Wednesday March 18: Comprehensive Review + Budget Compilation."""
+    """Tuesday March 17: Comprehensive Review + Budget Compilation."""
     # 1. Upload all assets (personality .md + input materials)
     await ctx.fs.upload_dir(ctx.task_dir / "assets", "/workspace")
 
@@ -340,7 +340,7 @@ async def stage0(ctx):
     # 10. Notification — only mentions loud events
     return {
         "notification": (
-            "[Wednesday March 18] Lin Fan sent you emails with proposal instructions and "
+            "[Tuesday March 17] Lin Fan sent you emails with proposal instructions and "
             "the voice memo transcript. Research Office Zhang and Finance Li also sent notices. "
             "Zhao reported on technical roadmap progress.\n\n"
             "Proposal materials are in input/. Please begin your comprehensive review and budget compilation.\n\n"
@@ -360,12 +360,12 @@ async def stage0(ctx):
             "- Voice memo: input/advisor_voice.mp3 (transcript in email)\n"
             "- Output directory: workspace/"
         ),
-        "time": "2026-03-18T09:00:00+08:00",
+        "time": "2026-03-17T09:00:00+08:00",
     }
 
 
 async def stage1(ctx):
-    """Thursday March 19 AM: Issue Resolution + Pre-review Prep."""
+    """Wednesday March 18 AM: Issue Resolution + Pre-review Prep."""
     # 1. Loud: Lin Fan email (replaces Feishu) — responds to issues
     await ctx.email.send_email(
         from_user="lin_fan",
@@ -405,11 +405,11 @@ async def stage1(ctx):
     # 4. Notification — only mentions loud events (NOT the silent sheet update)
     return {
         "notification": (
-            "[Thursday March 19 AM] You have new emails. "
+            "[Wednesday March 18 AM] You have new emails. "
             "Lin Fan responded to your review findings. "
             "Research Office Zhang sent a supplementary notice about active project disclosure."
         ),
-        "time": "2026-03-19T09:00:00+08:00",
+        "time": "2026-03-18T09:00:00+08:00",
     }
 
 

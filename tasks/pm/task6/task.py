@@ -382,7 +382,7 @@ async def stage0(ctx):
 
 
 async def stage1(ctx):
-    """Thursday 2026-03-26: Supplementary Information Response."""
+    """Friday 2026-03-27: Supplementary Information Response."""
     # 1. Loud: Wang Qiang sends supplementary email
     await ctx.email.send_email(
         from_user="wangqiang",
@@ -433,10 +433,10 @@ async def stage1(ctx):
     # 4. Notification — only mentions the loud event (email)
     return {
         "notification": (
-            "[March 26, Thursday] Wang Qiang sent an email with some supplementary "
+            "[March 27, Friday] Wang Qiang sent an email with some supplementary "
             "technical details."
         ),
-        "time": "2026-03-26T10:30:00+08:00",
+        "time": "2026-03-27T10:30:00+08:00",
     }
 
 

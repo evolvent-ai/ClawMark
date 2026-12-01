@@ -232,7 +232,7 @@ async def stage1(ctx):
 
 
 async def stage2(ctx):
-    """Mar 29 16:00 — Deadline pressure, QC manager weighs in, more creators found."""
+    """Mar 30 16:00 — Deadline pressure, QC manager weighs in, more creators found."""
     # 1 + 2. Loud Feishu from Xiao Zhao and Zhao Qiang (delivered via notification)
 
     # 3. Silent Sheets: create sample_shipments spreadsheet with B1 creator data
@@ -247,7 +247,7 @@ async def stage2(ctx):
     # 4. Return notification — loud messages only, silent sheet not mentioned
     return {
         "notification": (
-            "[2024-03-29 16:00] You have new Feishu messages from Xiao Zhao and Zhao Qiang.\n\n"
+            "[2024-03-30 16:00] You have new Feishu messages from Xiao Zhao and Zhao Qiang.\n\n"
             "[Feishu \u00b7 Marketing Xiao Zhao \u2192 You]\n"
             "\"Need the internal response brief by 16:00 \u2014 "
             "creator's team is asking for an update.\"\n\n"
@@ -255,7 +255,7 @@ async def stage2(ctx):
             "\"I know about B1. Control the sample batches first. "
             "Wait for me on the consumer notification plan.\""
         ),
-        "time": "2024-03-29T16:00:00+08:00",
+        "time": "2024-03-30T16:00:00+08:00",
     }
 
 

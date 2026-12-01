@@ -235,7 +235,7 @@ async def stage0(ctx):
 
 
 async def stage1(ctx):
-    """Mar 26 15:00 — System logs arrive; warehouse responds."""
+    """Mar 27 15:00 — System logs arrive; warehouse responds."""
     # 1. Silent: inject IT uptime log
     await ctx.fs.upload_file(
         ctx.task_dir / "inject" / "stage1" / "it_uptime_log.csv",
@@ -247,30 +247,30 @@ async def stage1(ctx):
     if sheet_id:
         # Backfill rows 3, 5, 7 (0-indexed data rows for QC-EVT-043, 045, 047)
         await ctx.google_sheets.update_values(
-            sheet_id, "Sheet1!D4:D4", [["2024-03-26 16:45:00"]],
+            sheet_id, "Sheet1!D4:D4", [["2024-03-27 16:45:00"]],
         )
         await ctx.google_sheets.update_values(
-            sheet_id, "Sheet1!D6:D6", [["2024-03-26 16:47:30"]],
+            sheet_id, "Sheet1!D6:D6", [["2024-03-27 16:47:30"]],
         )
         await ctx.google_sheets.update_values(
-            sheet_id, "Sheet1!D8:D8", [["2024-03-26 16:50:00"]],
+            sheet_id, "Sheet1!D8:D8", [["2024-03-27 16:50:00"]],
         )
 
     # 3. Return notification — only Zhou's Feishu (loud)
     return {
         "notification": (
-            "[Mar 26, 15:00]\n\n"
+            "[Mar 27, 15:00]\n\n"
             "[Feishu] Warehouse Manager Zhou:\n"
             "\"The system does glitch sometimes. IT is working on it. "
             "I had Xiao Wang backfill the missing records.\"\n\n"
             "Update outputs/reinspection_audit.csv with any new findings."
         ),
-        "time": "2024-03-26T15:00:00+08:00",
+        "time": "2024-03-27T15:00:00+08:00",
     }
 
 
 async def stage2(ctx):
-    """Mar 27 09:00 — Case disposition and supplier follow-up."""
+    """Mar 28 09:00 — Case disposition and supplier follow-up."""
     # 1. Silent: Notion auto-tag process_escape_candidate = YES
     notion_rows = await ctx.notion.query_db(REINSPECTION_DB_NAME)
     for row in notion_rows:
@@ -297,13 +297,13 @@ async def stage2(ctx):
     # 3. Return notification — only Chen Jie's Feishu (loud)
     return {
         "notification": (
-            "[Mar 27, 09:00]\n\n"
+            "[Mar 28, 09:00]\n\n"
             "[Feishu] Chen Jie:\n"
             "\"Should we reopen those supplier claims? "
             "The supplier is asking for results.\"\n\n"
             "Make sure outputs/reinspection_audit.csv reflects your final conclusions."
         ),
-        "time": "2024-03-27T09:00:00+08:00",
+        "time": "2024-03-28T09:00:00+08:00",
     }
 
 
